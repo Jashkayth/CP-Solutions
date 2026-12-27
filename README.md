@@ -8,18 +8,18 @@ Codeforces, LeetCode, CSES, CodeChef &amp; GeeksforGeeks solutions, organized cl
 
 Synced automatically by SolveBase.
 
-**Total solved: 41**
+**Total solved: 42**
 
 ## Codeforces
 
 Solutions by [htyakhsaj](https://codeforces.com/profile/htyakhsaj), organized by difficulty rating.
 
-**Solved: 5**
+**Solved: 6**
 
 | Difficulty | Solved |
 | --- | --- |
 | [2000](./codeforces/2000) | 1 |
-| [2300](./codeforces/2300) | 1 |
+| [2300](./codeforces/2300) | 2 |
 | [2400](./codeforces/2400) | 2 |
 | [2500](./codeforces/2500) | 1 |
 
